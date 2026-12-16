@@ -4,6 +4,10 @@ Trò chơi khám phá 2.5D bằng tiếng Việt. Minh và Lan có thể tự do
 
 ## Chơi trên web và ngoại tuyến
 
+[Chơi ngay trên GitHub Pages](https://sataprovn.github.io/giangsinh/).
+
+[Tải bản offline 1.0 từ GitHub](https://github.com/sataprovn/giangsinh/archive/refs/tags/offline-v1.0.0.zip). Giải nén và mở `Giang-sinh-An-Binh.html` bằng trình duyệt.
+
 Mở **Cài đặt → Tải bản offline** trên trang trò chơi. Lưu tệp `Giang-sinh-An-Binh.html`, sau đó mở bằng trình duyệt để chơi ngay cả khi mất mạng. Bản tải về chứa sẵn hình ảnh, phông chữ và âm thanh tổng hợp. Trình duyệt lưu tiến độ riêng cho từng bản nếu bộ nhớ cục bộ khả dụng.
 
 ## Điều khiển
